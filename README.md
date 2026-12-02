@@ -1,4 +1,7 @@
 # Raspberry-Pi HPC Cluster
+
+>👉 [Read my post on Medium explaining this project](https://medium.com/@hghcomphys/building-slurm-hpc-cluster-with-raspberry-pis-step-by-step-guide-ae84a58692d5)
+
 In this repository, I document my endeavor to construct a scalable high-performance computing (HPC) cluster using [Raspberry Pi](https://en.wikipedia.org/wiki/Raspberry_Pi), specifically tailored for data science applications. 
 The knowledge gained from this tutorial aims to assist you in building your own functional HPC cluster, capable of accommodating hundreds of compute nodes, and supporting both web-based (e.g. jupyterhub) and command-line interfaces.
 
